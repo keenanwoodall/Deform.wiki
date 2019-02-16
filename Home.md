@@ -1,7 +1,7 @@
 # Welcome to the Deform wiki!
 
-## [Walkthrough](Walkthrough)
-The [walkthrough](Walkthrough) will be a complete explanation and guide for Deform, explaining how the system works and giving examples.
+## Walkthrough
+The walkthrough will be a complete explanation and guide for Deform, explaining how the system works and giving examples.
 
-## [Scripting Reference](Scripting_Reference)
-The [scripting reference](Scripting_Reference) will contain the classes and structs that you may be accessing or extending. Each page will contain any exposed methods and properties as well as additional information and examples where needed.
+## Scripting Reference
+The scripting reference will contain the classes and structs that you may be accessing or extending. Each page will contain any exposed methods and properties as well as additional information and examples where needed.
