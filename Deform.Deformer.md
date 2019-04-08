@@ -2,6 +2,7 @@
 ## Description
 A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRenderer`. It holds a list of deformers which are applied to its mesh.
 ## Constant Properties
+<table>
 <tr>
 <td>COMPILE_SYNCHRONOUSLY</td>
 <td>Every job used by a deformer that is compiled by Burst sets the attributes CompileSynchronously property to this boolean. Change this if you want to change how all deformer jobs are compiled.</td>
