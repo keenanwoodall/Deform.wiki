@@ -1,6 +1,6 @@
 # Deformer
 ## Description
-A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRenderer`. It holds a list of deformers which are applied to its mesh.
+The base class for mesh deformation.
 ## Constant Properties
 <table>
 <tr>
