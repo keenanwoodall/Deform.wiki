@@ -5,7 +5,7 @@ A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRe
 <table>
 <tr>
 <td>COMPILE_SYNCHRONOUSLY</td>
-<td>Every job used by a deformer that is compiled by Burst sets the attributes CompileSynchronously property to this boolean. Change this if you want to change how all deformer jobs are compiled.</td>
+<td>Every job used by a deformer that is compiled by Burst sets the attribute's "CompileSynchronously" property to this boolean. Change this if you want to change how all deformer jobs are compiled.</td>
 </tr>
 <tr>
 <td>DEFAULT_BATCH_COUNT</td>
