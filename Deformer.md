@@ -2,7 +2,7 @@
 ## Description
 The base class for mesh deformation.
 
-## Public Properties
+## Properties
 <table>
 <th>Name</th>
 <th>Description</th>
