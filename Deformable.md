@@ -3,46 +3,59 @@
 A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRenderer`. It holds a list of deformers which are applied to its mesh.
 ## Properties
 <table>
+<th>Name</th>
+<th>Description</th>
+<th>Type</th>
 <tr>
 <td>UpdateMode</td>
 <td>The method in which the deformable will be updated.</td>
-</tr>
+<td>UpdateMode</td>
 <tr>
 <td>NormalsRecalculation</td>
 <td>The method in which normals are recalculated.</td>
+<td>NormalsRecalculation</td>
 </tr>
 <tr>
 <td>BoundsRecalculation</td>
 <td>The method in which bounds are recalculated</td>
+<td>BoundsRecalculation</td>
 </tr>
 <tr>
 <td>ColliderRecalculation</td>
 <td>The method in which the assigned calculator is updated.</td>
+<td>ColliderRecalculation</td>
 </tr>
 <tr>
 <td>MeshCollider</td>
 <td>The collider to sync with the deformable's mesh if ColliderRecalculation is set to Auto.</td>
+<td>MeshCollider</td>
 </tr>
 <tr>
 <td>DeformerElements</td>
 <td>The list of deformers that may be applied to the mesh.</td>
+<td>List<<span>DeformerElement</span>></td>
 </tr>
 <tr>
 <td>CustomBounds</td>
 <td>The bounds to use if BoundsRecalculation is set to Custom.</td>
+<td>Bounds</td>
 </tr>
 <tr>
 <td>Manager</td>
-<td>The DeformableManager that will be scheduling the deformable.</td>
+<td>The manager that will be scheduling the deformable.</td>
+<td>DeformableManager</td>
 </tr>
 <tr>
 <td>ModifiedDataFlags</td>
 <td>The mesh data that was modified.</td>
+<td>DataFlags</td>
 </tr>
 </table>
 
 ## Public Methods
 <table>
+<th>Name</th>
+<th>Description</th>
 <tr>
 <td>InitializeData</td>
 <td>Initializes mesh data.</td>
