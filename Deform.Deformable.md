@@ -75,6 +75,16 @@ A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRe
 <td>Returns true if the deformable can update.</td>
 </td>
 <tr>
+<tr>
+<td>AddDeformer</td>
+<td>Creates and adds a new deformer element.</td>
+</td>
+<tr>
+<tr>
+<td>RemoveDeformer</td>
+<td>Finds and removes and deformer elements with a matching deformer.</td>
+</td>
+<tr>
 <td>GetMesh</td>
 <td>Returns the original mesh.</td>
 </td>
