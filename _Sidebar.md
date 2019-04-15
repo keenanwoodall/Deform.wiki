@@ -9,7 +9,6 @@
 <a href="https://github.com/keenanwoodall/Deform/wiki/Deformable">Deformable</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/Deformer">Deformer</a><br>
 <details><summary>Deformers</summary>
-<details><summary>Normal</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BendDeformer">BendDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BlendDeformer">BlendDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BulgeDeformer">BulgeDeformer</a><br>
@@ -44,7 +43,6 @@
 <a href="https://github.com/keenanwoodall/Deform/wiki/CellularNoiseDeformer">CellularNoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/PerlinNoiseDeformer">PerlinNoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/SimplexNoiseDeformer">SimplexNoiseDeformer</a><br>
-</details>
 <details><summary>Mask</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BoxMaskDeformer">BoxMaskDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/MaskStateDeformer">MaskStateDeformer</a><br>
