@@ -42,6 +42,7 @@
 <a href="https://github.com/keenanwoodall/Deform/wiki/CellularNoiseDeformer">CellularNoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/PerlinNoiseDeformer">PerlinNoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/SimplexNoiseDeformer">SimplexNoiseDeformer</a><br>
+</details>
 <details><summary>Mask</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BoxMaskDeformer">BoxMaskDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/MaskStateDeformer">MaskStateDeformer</a><br>
