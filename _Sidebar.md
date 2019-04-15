@@ -38,7 +38,6 @@
 <a href="https://github.com/keenanwoodall/Deform/wiki/UVOffsetDeformer">UVOffsetDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/UVScaleDeformer">UVScaleDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/WaveDeformer">WaveDeformer</a><br>
-</details>
 <details><summary>Noise</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/CellularNoiseDeformer">CellularNoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/PerlinNoiseDeformer">PerlinNoiseDeformer</a><br>
