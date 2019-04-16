@@ -2,6 +2,23 @@
 ## Description
 The base class for mesh deformation.
 
+## Constant Properties
+<table>
+<th>Name</th>
+<th>Description</th>
+<th>Type</th>
+<tr>
+<td>COMPILE_SYNCHRONOUSLY</td>
+<td>Every job used by a deformer that is compiled by Burst sets the attribute's "CompileSynchronously" property to this boolean. Change this if you want to change how all deformer jobs are compiled.</td>
+<td>bool</td>
+</tr>
+<tr>
+<td>DEFAULT_BATCH_COUNT</td>
+<td>The default batch count you can use for deformer's jobs. It's really just here for people who don't know what the batch count means.</td>
+<td>int</td>
+</tr>
+</table>
+
 ## Properties
 <table>
 <th>Name</th>
@@ -37,22 +54,5 @@ The base class for mesh deformation.
 <tr>
 <td>CanProcess</td>
 <td>Returns true if "update" and "isActiveAndEnabled" is true.</td>
-</tr>
-</table>
-
-## Constant Properties
-<table>
-<th>Name</th>
-<th>Description</th>
-<th>Type</th>
-<tr>
-<td>COMPILE_SYNCHRONOUSLY</td>
-<td>Every job used by a deformer that is compiled by Burst sets the attribute's "CompileSynchronously" property to this boolean. Change this if you want to change how all deformer jobs are compiled.</td>
-<td>bool</td>
-</tr>
-<tr>
-<td>DEFAULT_BATCH_COUNT</td>
-<td>The default batch count you can use for deformer's jobs. It's really just here for people who don't know what the batch count means.</td>
-<td>int</td>
 </tr>
 </table>
