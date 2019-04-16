@@ -40,6 +40,7 @@
 <a href="https://github.com/keenanwoodall/Deform/wiki/WaveDeformer">WaveDeformer</a><br>
 <details><summary>Noise</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/CellularNoiseDeformer">CellularNoiseDeformer</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/NoiseDeformer">NoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/PerlinNoiseDeformer">PerlinNoiseDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/SimplexNoiseDeformer">SimplexNoiseDeformer</a><br>
 </details>
