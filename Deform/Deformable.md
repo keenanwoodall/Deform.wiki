@@ -99,7 +99,7 @@ A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRe
 </td>
 <tr>
 <td>GetMesh</td>
-<td>Returns the original mesh.</td>
+<td>Returns the dynamic mesh.</td>
 </td>
 <tr>
 <td>GetRenderer</td>
