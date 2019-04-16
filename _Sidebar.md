@@ -44,11 +44,11 @@
 <a href="https://github.com/keenanwoodall/Deform/wiki/SimplexNoiseDeformer">SimplexNoiseDeformer</a><br>
 </details>
 <details><summary>Mask</summary>
-<a href="https://github.com/keenanwoodall/Deform/wiki/BoxMaskDeformer">BoxMaskDeformer</a><br>
-<a href="https://github.com/keenanwoodall/Deform/wiki/MaskStateDeformer">MaskStateDeformer</a><br>
-<a href="https://github.com/keenanwoodall/Deform/wiki/SphereMaskDeformer">SphereMaskDeformer</a><br>
-<a href="https://github.com/keenanwoodall/Deform/wiki/VertexColorMaskDeformer">VertexColorMaskDeformer</a><br>
-<a href="https://github.com/keenanwoodall/Deform/wiki/VerticalGradientMaskDeformer">VerticalGradientMaskDeformer</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/BoxMask">BoxMask</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/MaskState">MaskState</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/SphereMask">SphereMask</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/VertexColorMask">VertexColorMask</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/VerticalGradientMask">VerticalGradientMask</a><br>
 </details>
 <details><summary>Utility</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/AutoGroupDeformer">AutoGroupDeformer</a><br>
