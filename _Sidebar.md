@@ -8,6 +8,7 @@
 <details><summary>Deform</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/Deformable">Deformable</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/Deformer">Deformer</a><br>
+<a href="https://github.com/keenanwoodall/Deform/wiki/DeformableManager">DeformableManager</a><br>
 <details><summary>Deformers</summary>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BendDeformer">BendDeformer</a><br>
 <a href="https://github.com/keenanwoodall/Deform/wiki/BlendDeformer">BlendDeformer</a><br>
