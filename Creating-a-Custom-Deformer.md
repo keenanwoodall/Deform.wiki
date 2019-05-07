@@ -58,7 +58,7 @@ public override JobHandle Process (MeshData data, JobHandle dependency = default
 	return new OffsetJob
 	{
 		vertices = data.DynamicNative.VertexBuffer
-	}.Schedule (data.Length, BatchCount, dependency);
+	}.Schedule (data.Length, 64, dependency);
 }
 
 ...
@@ -136,7 +136,7 @@ namespace Deform
 			{
 				offset = offset,
 				vertices = data.DynamicNative.VertexBuffer
-			}.Schedule (data.Length, BatchCount, dependency);
+			}.Schedule (data.Length, 64, dependency);
 		}
 
 		[BurstCompile]
