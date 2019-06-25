@@ -107,7 +107,7 @@ A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRe
 </td>
 <tr>
 <td>HasTarget</td>
-<td>Returns true if the deformables has a target to deform.</td>
+<td>Returns true if the deformable has a target to deform.</td>
 </td>
 <tr>
 <td>ChangeMesh</td>
