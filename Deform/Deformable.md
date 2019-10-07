@@ -22,7 +22,7 @@ A `Deformable` is used to manage deformation on a `MeshFilter` or `SkinnedMeshRe
 </tr>
 <tr>
 <td>ColliderRecalculation</td>
-<td>The method in which the assigned calculator is updated.</td>
+<td>The method in which the assigned collider is updated.</td>
 <td>ColliderRecalculation</td>
 </tr>
 <tr>
