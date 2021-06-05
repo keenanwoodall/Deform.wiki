@@ -2,7 +2,7 @@ One of the most common questions I get asked is, "Does Deform support skinned me
 
 This is due to how Unity updates skinned meshes. There is no hook that allows us to performantly modify a snapshot of the skinned mesh before it is rendered. The only thing we have access to is the unanimated shared mesh. This means that the Deformable has to modify the mesh _before_ the skinned vertices are moved by their joints.
 
-**So what does that look like?**
+> So what does that look like?
 
 Well, it's not always great. Here's an example:
 
@@ -12,7 +12,7 @@ Notice how the squash and stretch effect looks fine at first, but as soon as I r
 
 ***
 
-**So is it possible to correct the order of operations, and have Deform run on the resulting skinned mesh?**
+> So is it possible to correct the order of operations, and have Deform run on the resulting skinned mesh?
 
 Technically yes, but be warned this is _very_ slow and hacky. (it really is so slow that I hesitate to share this workaround 😅)
 
