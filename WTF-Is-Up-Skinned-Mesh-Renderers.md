@@ -6,7 +6,7 @@ This is due to how Unity updates skinned meshes. There is no hook that allows us
 
 Well, it's not always great. Here's an example:
 
-Notice how the squash and stretch effect looks fine at first, but as soon as I rotate the arms away from their default poses it completely breaks. This is because the Deformable is modifying the mesh _before_ the joints affect it. So in this example the model gets squashed _and then_ the arm joints cause the arms to point upwards.
+Notice how the squash and stretch effect looks fine at first, but as soon as I rotate the arms away from their default poses it completely breaks. This is because the Deformable is modifying the mesh _before_ the joints affect it. So in this example the model gets squashed _and then_ the arm joints rotate the arms upwards.
 
 ![pre skinning](https://i.imgur.com/EwPjhIt.gif)
 
