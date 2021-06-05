@@ -13,6 +13,7 @@ Notice how the squash and stretch effect looks fine at first, but as soon as I r
 ***
 
 **So is it possible to correct the order of operations, and have Deform run on the resulting skinned mesh?**
+
 Technically yes, but be warned this is _very_ slow and hacky. (it really is so slow that I hesitate to share this workaround 😅)
 
 While we don't have access to the final skinned mesh that is rendered, Unity allows us to bake out a snapshot to our own mesh using `skinnedMeshRenderer.Bake(outputMesh)`
