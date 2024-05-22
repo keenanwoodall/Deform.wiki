@@ -11,6 +11,11 @@ To demonstrate this using the previous example, the deformable now has a Sine an
 
 ![image](https://github.com/keenanwoodall/Deform/assets/9631530/7e9795ba-3ca7-43f2-b73d-e5a62361ed8d)
 
+If the Sine deformer is placed after the Mask State it is then masked by the Box Mask. (And in this case, the Mask State is redundant)
+
+![image](https://github.com/keenanwoodall/Deform/assets/9631530/0ffebf22-ed55-4fbc-b16d-ba3b3e7fbf92)
+
+
 ---
 
 Note: I am not particularly happy with the current masking implementation and am open to changing how it works. 
