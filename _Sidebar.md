@@ -3,6 +3,7 @@
 [Installation](Installation)<br>
 [Getting Started](Getting-Started)<br>
 [Creating a Custom Deformer](Creating-A-Custom-Deformer)<br>
+[Masking](Masking)<br>
 [Optimization Tips](Optimization-Tips)<br>
 [WTF Is Up Skinned Mesh Renderers?](WTF-Is-Up-Skinned-Mesh-Renderers)
 
